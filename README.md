@@ -4,7 +4,7 @@ Third-year Data Engineering student at ETSIT UPM · Researcher at GSI · Madrid
 
 ## Tech in my public work
 
-Python · Flask · SQLAlchemy · MySQL · HTML/CSS · OpenAPI · OpenTelemetry
+Python · pandas · scikit-learn · Flask · SQLAlchemy · MySQL · HTML/CSS · OpenAPI · OpenTelemetry
 
 ## Projects
 
@@ -12,6 +12,7 @@ Python · Flask · SQLAlchemy · MySQL · HTML/CSS · OpenAPI · OpenTelemetry
 |---|---|
 | [Lost-and-found web app](https://github.com/belentjd/lost-and-found-web-app) | Coursework built in five stages, from a static site to a Flask app with login, roles and a REST API |
 | [Python exercises](https://github.com/belentjd/Projects) | First-year exercises: object-oriented design and command-line tools |
+| [Bank marketing prediction](https://github.com/belentjd/bank-marketing-term-deposit) | Machine learning coursework: exploratory analysis with hypothesis tests and comparison of decision tree, KNN, tree ensembles and AdaBoost to predict term-deposit subscription |
 
 ## Open-source contributions
 
